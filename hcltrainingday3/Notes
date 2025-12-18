@@ -1,0 +1,133 @@
+Constants
+=============
+int a=10b;
+int a=10;
+int a=010;
+int a=ox10;
+float a=3.2f;
+double d=54.3;
+long a=1234L;
+boolean b=false;
+
+Operaters
+===========
+12/0=error;
+12/3=4;
+12%3=0;
+=
++=
+-+
+x=x+10;
+x+=10;
+++
+int x=10,y;
+y=++x;
+y=x++;
+?:
+a>b?a:b;
+
+>
+>=
+<
+<=
+==
+!=
+
+Logical
+==========
+&&
+||
+!
+
+Bitwise
+==========
+&
+|
+!
+<<
+>>
+
+
+Control Statement
+===================
+
+1. Selection
+a) if
+b) switch
+
+1. if(condition)
+    st1;
+else
+    st2;
+
+2.
+if(condition)
+    st1;
+else if(condition)
+    st2;
+else
+    st3;
+3.
+if(condition)
+    st1;
+else if(condition)
+    st2;
+else if(condition)
+    st2;
+else
+    st3;
+
+4.
+if(condition)
+    st1;
+    if(condition)
+      st1;
+    else if(condition)
+      st2;
+    else if(condition)
+      st2;
+else
+    st3;
+
+
+Loop
+======
+1. while
+
+initialization;
+while(condition)
+{
+    sts;
+    incr/decr;
+}
+
+2. do-while
+
+do
+{
+    sts;
+    incr/decr;
+}while(condition);
+
+3. for
+
+for(initialization;condition;incr/decr)
+{
+        sts;
+}
+
+4. for-each
+
+for(data_type variable_name : array_name)
+{
+        sts;
+}
+
+
+Jump Statement
+================
+1. break;
+2. continue;
+3. goto;
+4. return
+5. try-catch

@@ -1,0 +1,75 @@
+| Feature       | String                    | StringBuffer             | StringBuilder       |
+| ------------- | ------------------------- | ------------------------ | ------------------- |
+| Mutability    | **Immutable**             | **Mutable**              | **Mutable**         |
+| Thread Safe   | Yes                       | Yes (synchronized)       | ❌ No               |
+| Performance   | Slow (new object created) | Slow                     | **Fastest**         |
+| Memory        | More                      | Less                     | Less                |
+| Introduced in | Java 1.0                  | Java 1.0                 | Java 1.5            |
+| Use case      | Fixed text                | Multi-thread environment | Single-thread, fast |
+
+
+Array
+======
+1. data_type variable_name []= new data_type[size];
+2. data_type [] variable_name = new data_type[size];
+3. data_type [] variable_name;
+   variable_name=new  data_type[size];
+4. data_type variable_name [];
+   variable_name=new  data_type[size];
+
+
+2D Array:
+===========
+1. data_type variable_name [][]= new data_type[size][size];
+2. data_type [][] variable_name = new data_type[size][size];
+3. data_type [][] variable_name;
+   variable_name=new  data_type[size][size];
+4. data_type variable_name [][];
+   variable_name=new  data_type[size][size];
+
+
+String Classes
+=================
+1. String
+2. StringBuffer
+3.StringBuilder
+
+Methods in String Class
+===========================
+1. length()
+2. toLowerCase()
+3. toUpperCase()
+4. contains()
+5. indexOf()
+6. charAt()
+7. equals()
+8. equalsIgnoreCase()
+9. startsWith()
+10.endsWith()
+11.lastIndexOf()
+12.compareTo()
+13.trim()
+14.split()
+15.join()
+16.substring()
+17.concat()
+18.matches()
+19.valueOf()
+20.toString()
+
+
+StringBuffer Class
+===================
+
+StringBuffer sb=new StringBuffer("Hello");
+
+Methods
+--------
+1. capacity()
+2. length()
+3. append()
+4. insert()
+5. reverse()
+6. delete()
+7. deleteCharAt()
+
